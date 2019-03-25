@@ -1,7 +1,9 @@
 Hello Investors,
 <a href="https://www.careesma.in/company/epic-research-jobs/16457">Epic Research</a> is very delightful to share some stock market tips which can help investors and traders to maximize their profit. This Untold secret which you can easily catch-up in a very short time because i had seen so many investors who do not have time to read in their hectic schedule, so i thought to give them few point over which they can look up before entering in the stock market field or are already in this field.
 Let’s open the mystery box of the Untold secret to stock market tips point by point so that it will be more easy for those investors and trader who have very hectic schedule.
+
 Secret 1 : Opt Long term Investments.
+
 This secret is going to play very very important role in your stock market life. As we bless our child with the saying “Long live, Happy live”, you must bless your stocks with the same saying so that your can get back the desired output of your investments. If you are thinking to be billionaire in a day or week then its my personal advise to run far away from this market, stock market is not for those who dream with their eyes closed. Stock Market is for those how run for dreams keeping eyes wide open 24*7 .
 So I will suggest you to
 Don’t invest money in the stock market if you are thinking to be rich in a night.
